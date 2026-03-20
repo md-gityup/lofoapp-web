@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/school/:path*", "destination": "https://lofo-ai-production.up.railway.app/school/:path*" }
+  ]
+}
