@@ -1,5 +1,7 @@
 {
   "rewrites": [
-    { "source": "/school/:path*", "destination": "https://lofo-ai-production.up.railway.app/school/:path*" }
+    { "source": "/school/:path*", "destination": "https://lofo-ai-production.up.railway.app/school/:path*" },
+    { "source": "/admin",         "destination": "https://lofo-ai-production.up.railway.app/admin" },
+    { "source": "/map",           "destination": "https://lofo-ai-production.up.railway.app/map" }
   ]
 }
