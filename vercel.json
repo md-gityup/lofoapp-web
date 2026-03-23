@@ -1,7 +1,8 @@
 {
   "rewrites": [
-    { "source": "/school/:path*", "destination": "https://lofo-ai-production.up.railway.app/school/:path*" },
-    { "source": "/admin",         "destination": "https://lofo-ai-production.up.railway.app/admin" },
-    { "source": "/map",           "destination": "https://lofo-ai-production.up.railway.app/map" }
+    { "source": "/school/:path*",  "destination": "https://lofo-ai-production.up.railway.app/school/:path*" },
+    { "source": "/admin",          "destination": "https://lofo-ai-production.up.railway.app/admin" },
+    { "source": "/map",            "destination": "https://lofo-ai-production.up.railway.app/map" },
+    { "source": "/lofo-shared.css","destination": "https://lofo-ai-production.up.railway.app/lofo-shared.css" }
   ]
 }
