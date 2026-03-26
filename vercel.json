@@ -1,5 +1,7 @@
 {
   "rewrites": [
+    { "source": "/.well-known/apple-app-site-association", "destination": "https://lofo-ai-production.up.railway.app/.well-known/apple-app-site-association" },
+    { "source": "/reject/:token",  "destination": "https://lofo-ai-production.up.railway.app/reject/:token" },
     { "source": "/school/:path*",  "destination": "https://lofo-ai-production.up.railway.app/school/:path*" },
     { "source": "/admin",          "destination": "https://lofo-ai-production.up.railway.app/admin" },
     { "source": "/map",            "destination": "https://lofo-ai-production.up.railway.app/map" },
